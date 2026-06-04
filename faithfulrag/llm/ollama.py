@@ -97,7 +97,7 @@ async def ollama_complete(
     kwargs.pop("hashing_kv", None)
     
     return await ollama_chat_completion(
-        model=model_name,
+        model_name=model_name,
         prompt=prompt,
         system_prompt=system_prompt,
         history_messages=history_messages,
